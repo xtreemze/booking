@@ -27,6 +27,7 @@ jobs:
           npm outdated --json > /tmp/outdated-before.json || true
           npm update
           npm ci
+          rm -rf dist
           npm run ci
       - name: Export migration diff
         if: always()
